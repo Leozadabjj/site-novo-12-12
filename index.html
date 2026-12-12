@@ -1,0 +1,584 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Iniciante Turbo | Prof. Leozadabjj</title>
+<meta name="description" content="Iniciante Turbo: mais de 20 módulos e 100 videoaulas para parar de ser amassado e evoluir no jiu-jítsu, com 3 bônus e garantia de 7 dias.">
+<meta name="theme-color" content="#f26b1d">
+<meta name="application-name" content="Iniciante Turbo">
+<meta property="og:site_name" content="Iniciante Turbo">
+<meta property="og:title" content="Iniciante Turbo | Prof. Leozadabjj">
+<meta property="og:description" content="Pare de ser amassado e ative o modo turbo no seu jiu-jítsu. Mais de 100 videoaulas e 3 bônus.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 100 100%27%3E%3Crect width=%27100%27 height=%27100%27 rx=%2722%27 fill=%27%23000%27/%3E%3Ctext x=%2750%27 y=%2774%27 font-size=%2772%27 text-anchor=%27middle%27 fill=%27%23f26b1d%27 font-family=%27Impact,sans-serif%27%3ET%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#070707;--bg2:#111111;--card:#151515;--line:#2a2a2a;--line2:#3a3a3a;
+  --tx:#f6f5f2;--mut:#aeaea8;--or:#f26b1d;--or2:#ff8a3d;--ordeep:#a8420b;--red:#f26b1d;--gray:#8d8d88;
+  --r:14px;--sh:0 14px 34px rgba(0,0,0,.55),inset 0 1px 0 rgba(255,255,255,.04);
+  --disp:Anton,Impact,'Arial Narrow',sans-serif;
+  --pad:clamp(56px,11vw,88px);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{background:var(--bg);color:var(--tx);font:500 17px/1.6 Barlow,system-ui,-apple-system,'Segoe UI',sans-serif;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;overflow-x:hidden}
+img{max-width:100%;display:block}
+a{color:inherit}
+.wrap{width:100%;max-width:1080px;margin:0 auto;padding:0 20px}
+.narrow{max-width:620px}
+section{padding:var(--pad) 0;position:relative}
+.alt{background:linear-gradient(180deg,#151515,#0d0d0d);border-block:1px solid var(--line2)}
+h1,h2,h3{font-family:var(--disp);font-weight:400;text-transform:uppercase;letter-spacing:.015em;line-height:1.06}
+h2{font-size:clamp(30px,8.4vw,52px)}
+h3{font-size:22px;line-height:1.15}
+.or{color:var(--or)}
+.sh{text-align:center;margin-bottom:34px}
+.sh h2:after{content:"";display:block;width:56px;height:4px;background:var(--or);border-radius:4px;margin:16px auto 0}
+.sh p{color:var(--mut);max-width:52ch;margin:16px auto 0}
+
+/* botões */
+.btn{display:flex;align-items:center;justify-content:center;flex-direction:column;text-align:center;text-decoration:none;color:#0a0a0a;background:linear-gradient(180deg,var(--or2),var(--or));font:700 19px/1.15 Barlow,sans-serif;padding:19px 24px;border-radius:12px;box-shadow:0 10px 26px rgba(242,107,29,.35),inset 0 1px 0 rgba(255,255,255,.35);transition:transform .15s,box-shadow .15s,filter .15s;min-height:62px}
+.btn:hover{transform:translateY(-2px);filter:brightness(1.06);box-shadow:0 14px 32px rgba(242,107,29,.45),inset 0 1px 0 rgba(255,255,255,.35)}
+.btn:active{transform:translateY(0) scale(.99)}
+.btn small{font-weight:600;font-size:13px;opacity:.78;margin-top:3px}
+.btn.pulse{animation:pulse 2.6s infinite}
+@keyframes pulse{0%{box-shadow:0 10px 26px rgba(242,107,29,.35),0 0 0 0 rgba(242,107,29,.55)}70%{box-shadow:0 10px 26px rgba(242,107,29,.35),0 0 0 16px rgba(242,107,29,0)}100%{box-shadow:0 10px 26px rgba(242,107,29,.35),0 0 0 0 rgba(242,107,29,0)}}
+.cta{max-width:440px;margin:34px auto 0}
+a:focus-visible,summary:focus-visible,.mods:focus-visible{outline:3px solid var(--or2);outline-offset:3px;border-radius:8px}
+
+/* barra de topo */
+.top{background:var(--or);color:#0a0a0a;font-weight:700;text-align:center;padding:10px 14px;font-size:15px;line-height:1.3}
+.top s{opacity:.7}.top b{font-variant-numeric:tabular-nums;background:#0a0a0a;color:var(--or2);padding:2px 9px;border-radius:6px;margin-left:4px;letter-spacing:.04em;font-family:var(--disp);font-weight:400;font-size:17px}
+
+/* hero */
+.hero{padding:26px 0 var(--pad);text-align:center;overflow:hidden;background:radial-gradient(90% 55% at 50% 0,rgba(242,107,29,.22),transparent 70%),linear-gradient(180deg,#120700,#050505 60%)}
+.logo{width:min(80%,360px);height:auto;margin:0 auto 22px}
+.brand{display:inline-flex;align-items:center;gap:9px;font:400 26px/1 var(--disp);letter-spacing:.06em;text-transform:uppercase;margin-bottom:18px}
+.brand svg{width:26px;height:26px;fill:var(--or)}
+.brand span{color:var(--or)}
+.photo{position:relative;width:min(100%,360px);aspect-ratio:1;margin:0 auto -64px;-webkit-mask-image:radial-gradient(closest-side,#000 62%,transparent 100%);mask-image:radial-gradient(closest-side,#000 62%,transparent 100%)}
+.photo img{width:100%;height:100%;object-fit:cover}
+.hero .in{position:relative;z-index:1}
+.badge{display:inline-block;border:1.5px solid var(--or);color:var(--or2);padding:6px 16px;border-radius:99px;font-weight:700;font-size:15px;background:rgba(242,107,29,.08)}
+.hero h1{font-size:clamp(32px,8.6vw,62px);line-height:1.1;margin:6px 0 18px}
+.hero h1 span{display:inline;color:var(--or);text-shadow:0 6px 40px rgba(242,107,29,.35)}
+.hero .sub{font-size:clamp(18px,4.6vw,22px);max-width:36ch;margin:0 auto 22px;color:#e9e8e4}
+.hero .sub b{color:var(--or2)}
+.deal-strip{display:inline-flex;flex-direction:column;gap:2px;align-items:center;background:rgba(0,0,0,.55);border:1px solid var(--line2);border-radius:var(--r);padding:12px 22px;margin-bottom:22px;box-shadow:var(--sh)}
+.deal-strip s{color:var(--mut);text-decoration-color:var(--red);text-decoration-thickness:2px}
+.deal-strip strong{font:400 30px/1.1 var(--disp);letter-spacing:.02em;color:var(--or2)}
+.deal-strip .inc{color:var(--or2);font-weight:700;font-size:14px;margin-bottom:4px}
+.deal-strip span{color:var(--mut);font-size:15px}
+.trust{display:flex;flex-wrap:wrap;gap:8px 18px;justify-content:center;margin-top:18px;font-size:14px;color:var(--mut)}
+.trust span{display:inline-flex;align-items:center;gap:6px}
+.trust svg{width:15px;height:15px;stroke:var(--or2);fill:none;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}
+
+/* faixa preta (divisor) */
+.belt{height:30px;background:#050505;border-block:1px solid var(--line2);position:relative;overflow:hidden}
+.belt:after{content:"";position:absolute;right:9%;top:0;bottom:0;width:84px;background:var(--red);box-shadow:inset 9px 0 0 #000,inset -9px 0 0 #000}
+.belt:before{content:"";position:absolute;right:calc(9% + 24px);top:5px;bottom:5px;width:36px;background:repeating-linear-gradient(90deg,#f6f5f2 0 5px,transparent 5px 11px);z-index:1;opacity:.92}
+
+/* números */
+.stats{display:grid;grid-template-columns:1fr 1fr;background:var(--bg2);border-bottom:1px solid var(--line)}
+.stats>div{padding:26px 10px;text-align:center;border-right:1px solid var(--line);border-top:1px solid var(--line)}
+.stats>div:nth-child(2n){border-right:0}
+.stats b{display:block;font:400 clamp(40px,10vw,56px)/1 var(--disp);color:var(--or)}
+.stats span{color:var(--mut);font-size:15px}
+
+/* antes / depois */
+.two{display:grid;gap:18px}
+.box{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:26px 24px;box-shadow:var(--sh)}
+.box h3{margin-bottom:14px;padding-bottom:14px;border-bottom:1px solid var(--line)}
+.box ul{list-style:none}
+.box li{padding:10px 0 10px 32px;position:relative}
+.box li:before{content:"";position:absolute;left:0;top:15px;width:18px;height:18px;border-radius:50%;background:rgba(160,160,155,.16) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23b9b9b3' stroke-width='3.5' stroke-linecap='round'%3E%3Cpath d='M7 7l10 10M17 7L7 17'/%3E%3C/svg%3E") center/12px no-repeat}
+.box.win{border-color:var(--or);background:linear-gradient(180deg,#1b0d03,#121212 70%)}
+.box.win li:before{background:rgba(242,107,29,.22) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23ff8a3d' stroke-width='3.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12.5l4.5 4.5L19 7.5'/%3E%3C/svg%3E") center/12px no-repeat}
+
+/* benefícios */
+.feat{display:grid;gap:14px}
+.f{display:flex;gap:16px;align-items:flex-start;background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:20px;box-shadow:var(--sh)}
+.f i{flex:0 0 46px;height:46px;border-radius:12px;background:rgba(242,107,29,.14);display:grid;place-items:center}
+.f svg{width:24px;height:24px;stroke:var(--or2);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.f b{display:block;font-size:19px;line-height:1.25;margin-bottom:2px}
+.f span{color:var(--mut);font-size:16px}
+.sub-h{text-align:center;font:400 22px/1.2 var(--disp);text-transform:uppercase;letter-spacing:.02em;margin:46px 0 6px}
+.sub-h+p{text-align:center;color:var(--mut);font-size:15px}
+
+/* módulos: loop infinito */
+.marquee{overflow:hidden;margin:18px -20px 0;padding:8px 0 12px;-webkit-mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent);mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent)}
+.track{display:flex;width:max-content;animation:slide 44s linear infinite}
+.track img{flex:0 0 auto;width:120px;height:auto;margin-right:12px;border-radius:10px;box-shadow:0 8px 20px rgba(0,0,0,.6)}
+.marquee:hover .track,.marquee:active .track{animation-play-state:paused}
+@keyframes slide{to{transform:translateX(-50%)}}
+
+/* como funciona */
+.steps{display:grid;gap:14px;counter-reset:s}
+.st{position:relative;background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:22px 20px 22px 76px;box-shadow:var(--sh)}
+.st:before{counter-increment:s;content:counter(s);position:absolute;left:20px;top:20px;width:42px;height:42px;border-radius:50%;background:var(--or);color:#0a0a0a;font:400 22px/42px var(--disp);text-align:center}
+.st b{display:block;font-size:19px;line-height:1.25}
+.st span{color:var(--mut);font-size:16px}
+
+/* bônus */
+.bonus{display:grid;gap:16px}
+.bonus article{display:grid;grid-template-columns:128px 1fr;background:var(--card);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;box-shadow:var(--sh)}
+.bonus article img{width:100%;height:100%;object-fit:cover}
+.bonus .bi{padding:18px 18px 20px;align-self:center}
+.bonus .tag{display:inline-block;background:var(--or);color:#0a0a0a;font-weight:700;font-size:12px;padding:3px 10px;border-radius:5px;margin-bottom:10px;letter-spacing:.03em}
+.bonus p{color:var(--mut);font-size:15.5px;margin-top:6px;line-height:1.5}
+
+/* depoimentos */
+.mods{display:flex;align-items:center;gap:14px;overflow-x:auto;padding:6px 20px 18px;margin:0 -20px;-webkit-overflow-scrolling:touch;scroll-padding:0 20px;scrollbar-width:none}
+.mods::-webkit-scrollbar{display:none}
+.mods>img{flex:0 0 82%;max-width:360px;height:auto;border-radius:var(--r);border:1px solid var(--line2);background:#0a0a0a;box-shadow:var(--sh)}
+.vid{max-width:760px;margin:20px auto 0;border-radius:var(--r);overflow:hidden;border:1px solid var(--or);box-shadow:0 18px 44px rgba(0,0,0,.6),0 0 40px rgba(242,107,29,.15)}
+.vid{position:relative}
+.vid{aspect-ratio:1828/860;background:#0a0a0a}
+.vid img{display:block;width:100%;height:100%;object-fit:cover}
+.vid video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .35s}
+.vid.on video{opacity:1}
+.gor{width:170px;height:auto;margin:0 auto 16px}
+.dep{position:relative}
+.arr{position:absolute;top:50%;transform:translateY(-60%);z-index:3;width:44px;height:44px;border-radius:50%;border:1px solid var(--or);background:rgba(10,10,10,.82);color:var(--or2);font:400 30px/1 Barlow,sans-serif;cursor:pointer;display:grid;place-items:center;padding:0 0 4px;-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
+.arr:hover{background:var(--or);color:#0a0a0a}
+.arr.l{left:-6px}.arr.r{right:-6px}
+.mods{cursor:grab}
+.mods>img{flex:0 0 min(82%,340px)!important;max-width:340px!important}
+.hint{color:var(--mut);font-size:14px;text-align:center;margin-top:2px}
+
+/* professor */
+.prof{display:grid;gap:26px;text-align:center;justify-items:center}
+.prof img.me{border-radius:50%;width:220px;height:220px;object-fit:cover;border:4px solid var(--or);box-shadow:0 0 0 9px #1d0e00,0 20px 40px rgba(0,0,0,.6)}
+.prof h2{margin-bottom:14px}
+.prof p{color:#dcdbd6}
+.prof p+p{margin-top:12px}
+.prof strong{color:var(--or2);font-weight:700}
+.titles{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:10px}
+.th{margin-top:20px;font:400 18px/1.2 var(--disp);text-transform:uppercase;letter-spacing:.04em;color:var(--or2)}
+.titles span{border:1px solid var(--line2);background:var(--card);border-radius:14px;padding:10px 16px;font-size:15px;color:var(--tx);text-align:left;flex:1 1 220px;max-width:300px}
+.titles b{display:block;font-weight:700;line-height:1.3}
+.titles small{display:block;color:var(--mut);font-size:13px;line-height:1.4;margin-top:2px}
+
+/* oferta */
+.offer{scroll-margin-top:0;background:radial-gradient(80% 60% at 50% 0,rgba(242,107,29,.2),transparent 70%),#050505;border-block:2px solid var(--or);text-align:center}
+.deal{max-width:460px;margin:0 auto;background:linear-gradient(180deg,#151515,#0a0a0a);border:2px solid var(--or);border-radius:18px;padding:30px 22px 26px;box-shadow:0 24px 60px rgba(0,0,0,.7),0 0 60px rgba(242,107,29,.18)}
+.deal ul{list-style:none;text-align:left;margin-bottom:24px}
+.deal li{padding:10px 0 10px 32px;position:relative;border-bottom:1px solid var(--line)}
+.deal li:last-child{border:0}
+.deal li:before{content:"";position:absolute;left:0;top:14px;width:20px;height:20px;border-radius:50%;background:rgba(242,107,29,.2) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23ff8a3d' stroke-width='3.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12.5l4.5 4.5L19 7.5'/%3E%3C/svg%3E") center/13px no-repeat}
+.old{color:var(--mut);font-size:19px}
+.old s{text-decoration-color:var(--red);text-decoration-thickness:3px}
+.price{font:400 clamp(50px,14.5vw,76px)/1.02 var(--disp);color:var(--or);margin-top:4px}
+.price small{font-size:.36em;color:var(--tx);margin-right:6px;letter-spacing:.03em}
+.cash{font:400 clamp(19px,5.4vw,24px)/1.2 var(--disp);text-transform:uppercase;letter-spacing:.03em;color:var(--mut);margin:6px 0 16px}
+.cash b{font-weight:400;color:var(--or)}
+.save{display:inline-block;background:rgba(242,107,29,.14);border:1px solid rgba(242,107,29,.5);color:var(--or2);font-weight:700;font-size:14.5px;padding:5px 14px;border-radius:99px;margin-bottom:22px}
+.sec{display:flex;justify-content:center;gap:8px 18px;flex-wrap:wrap;font-size:13.5px;color:var(--mut);margin-top:18px}
+.sec span{display:inline-flex;align-items:center;gap:6px}
+.sec svg{width:14px;height:14px;stroke:var(--or2);fill:none;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}
+
+/* garantia */
+.guar{display:grid;gap:22px;justify-items:center;text-align:center}
+.guar img.seal{width:100%;max-width:380px;height:auto;border-radius:18px;box-shadow:var(--sh)}
+.guar p{color:#dcdbd6;max-width:54ch}
+.guar p b{color:var(--or2)}
+
+/* faq */
+.faq{max-width:720px;margin:0 auto;display:grid;gap:10px}
+details{background:var(--card);border:1px solid var(--line);border-radius:12px;box-shadow:var(--sh)}
+details[open]{border-color:var(--or)}
+summary{cursor:pointer;list-style:none;padding:18px 52px 18px 20px;font-weight:700;line-height:1.35;position:relative}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"";position:absolute;right:20px;top:50%;width:11px;height:11px;border-right:3px solid var(--or);border-bottom:3px solid var(--or);transform:translateY(-70%) rotate(45deg);transition:transform .2s}
+details[open] summary:after{transform:translateY(-30%) rotate(-135deg)}
+details p{color:var(--mut);padding:0 20px 20px}
+
+/* final + rodapé */
+.final{text-align:center;background:radial-gradient(70% 70% at 50% 100%,rgba(242,107,29,.18),transparent 70%)}
+.final h2{margin-bottom:12px}
+.final p{color:var(--mut);max-width:44ch;margin:0 auto}
+.wa{display:inline-block;margin-top:22px;color:var(--mut);font-size:15px}
+footer{padding:34px 0 28px;color:#8a8a84;font-size:13px;text-align:center;border-top:1px solid var(--line);line-height:1.6}
+footer p+p{margin-top:8px}
+footer .dom{color:var(--tx);font-weight:600;font-size:14px}
+
+/* barra fixa mobile */
+.sticky{position:fixed;left:0;right:0;bottom:0;z-index:30;background:rgba(5,5,5,.96);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);border-top:1px solid var(--or);padding:10px 16px calc(10px + env(safe-area-inset-bottom,0px));display:flex;gap:14px;align-items:center;justify-content:center;transition:transform .3s}
+.sticky.hide{transform:translateY(110%)}
+.sticky .p{line-height:1.05;font-size:12.5px;color:var(--mut)}
+.sticky .p b{display:block;font:400 26px/1.05 var(--disp);color:var(--or2);white-space:nowrap}
+.sticky .btn{flex:1;max-width:250px;min-height:50px;padding:12px 18px;font-size:17px;animation:none}
+
+@media(min-width:760px){
+  body{font-size:18px;padding-bottom:0}
+  .sticky{display:none}
+  .wrap{padding:0 32px}
+  .stats{grid-template-columns:repeat(4,1fr)}
+  .stats>div{border-top:0}
+  .stats>div:nth-child(2n){border-right:1px solid var(--line)}
+  .stats>div:last-child{border-right:0}
+  .two{grid-template-columns:1fr 1fr}
+  .feat{grid-template-columns:1fr 1fr}
+  .steps{grid-template-columns:repeat(3,1fr)}
+  .st{padding:84px 22px 24px}
+  .st:before{left:22px;top:22px}
+  .bonus{grid-template-columns:repeat(3,1fr)}
+  .bonus article{grid-template-columns:1fr}
+  .bonus article img{aspect-ratio:3/2;height:auto;object-position:top}
+  .mods>img{flex-basis:320px}
+  .track img{width:150px}
+  .prof{grid-template-columns:auto 1fr;text-align:left;justify-items:start;gap:44px}
+  .prof img.me{width:280px;height:280px}
+  .titles{justify-content:flex-start}
+  .marquee{margin-inline:0}
+  .hero{padding-top:34px}
+  .hero .wrap{text-align:center;max-width:860px}
+  .hero .logo{width:min(80%,360px);height:auto;margin:0 auto 22px}
+.brand{margin-bottom:6px}
+  .hero .head{grid-column:1/-1}
+  .photo{order:2;width:100%;max-width:480px;margin:0 auto}
+  .hero .sub{margin-left:auto;margin-right:auto}
+  .hero .in{order:1}
+  .hero .trust{justify-content:center}
+  .hero .btn{max-width:420px;margin-left:auto;margin-right:auto}
+}
+
+/* laranja + grafite, com poucos blocos claros */
+:root{--bg:#18181b;--bg2:#222226;--card:#242428;--line:#38383e;--line2:#46464d;--mut:#c4c4c8}
+.alt,.dk{background:#1f1f23;border:0}
+.hero{background:linear-gradient(rgba(255,255,255,.045) 1px,transparent 1px) 0 0/100% 34px,linear-gradient(90deg,rgba(255,255,255,.045) 1px,transparent 1px) 0 0/34px 100%,radial-gradient(90% 60% at 50% 0,rgba(242,107,29,.55),transparent 72%),#18181b}
+.hero h1{font-size:clamp(40px,11vw,76px)}.hero h1 span{display:block}
+.proof{display:inline-block;background:var(--or);color:#111;font-weight:700;border-radius:99px;padding:7px 18px;margin-bottom:16px}
+.sub2{max-width:44ch;margin:0 auto 22px;color:#dcdce0}
+.quem h3{border:0;padding:0;margin:0 0 8px}.quem p{color:var(--mut)}
+.fx{display:block;width:150px;height:18px;border-radius:4px;margin-bottom:18px;background:linear-gradient(90deg,var(--c) 73%,#050505 73% 90%,var(--c) 90%)}.branca{--c:#f3f1ea}.azul{--c:#2f7df6}
+@media(min-width:760px){.feat{grid-template-columns:repeat(3,1fr)!important}}
+.dt{font-size:30px;color:var(--or);margin-bottom:12px}
+.lt .box{background:#0f0f11;border-color:#0f0f11;color:#fff}.lt .box h3{border-color:#333}.lt .box.win{background:#f26b1d;border-color:#f26b1d;color:#111}.lt .box.win h3{color:#111;border-color:rgba(0,0,0,.25)}.lt .box.win li{font-weight:600}.lt .box.win li:before{background-color:#111}
+.lt .btn{background:linear-gradient(180deg,#ff8a3d,#f26b1d)}
+.who{display:flex;gap:12px;align-items:center;justify-content:center;text-align:left;margin:0 0 22px;font-size:14px;color:var(--mut)}
+.who img{width:64px;height:64px;border-radius:50%;object-fit:cover;border:3px solid var(--or)}.who b{display:block;color:#fff;font-size:17px}
+.hero .btn{max-width:440px;margin:0 auto}
+.btn{color:#111}
+.stats{background:var(--or);border:0}.stats>div{border-color:rgba(0,0,0,.18)!important}.stats b,.stats span{color:#111;font-weight:700}.stats b{font-weight:400}
+.diag{border-bottom:4px solid var(--or)}
+.chips{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;max-width:720px;margin:0 auto 24px}
+.chips button{font:600 16px Barlow,sans-serif;color:#fff;background:var(--card);border:2px solid var(--line2);border-radius:99px;padding:11px 18px;cursor:pointer}
+.chips button[aria-pressed=true]{background:var(--or);border-color:var(--or);color:#111}
+.res{display:grid;grid-template-columns:1fr 1fr;gap:14px;max-width:440px;margin:0 auto}.res[hidden]{display:none}
+.res img{border-radius:12px;width:100%;height:auto;border:2px solid var(--or)}.res figcaption{font-weight:700;font-size:15px;line-height:1.3;margin-top:8px;text-align:center}
+.lt{--tx:#161616;--mut:#55555a;--card:#fff;--line:#e4e4e7;--or2:#b84a08;--sh:0 10px 28px rgba(0,0,0,.09);background:#f4f4f5;color:var(--tx)}
+
+.og{background:var(--or);color:#111}.og .sh h2,.og .sh .or{color:#111}.og .sh h2:after{background:#111}.og .st{background:#1f1f23;color:#fff;border:0}
+.offer{background:var(--or);border:0}.offer .sh h2,.offer .sh .or{color:#111}.offer .sh h2:after{background:#111}
+.deal{background:#1c1c20;border:3px solid #111;box-shadow:0 24px 60px rgba(60,20,0,.45)}
+#oferta{scroll-margin-top:0}
+@media(prefers-reduced-motion:reduce){
+  .track{animation:none}
+  html{scroll-behavior:auto}
+  .btn.pulse{animation:none}
+}
+</style>
+</head>
+<body>
+
+<div class="top">Desconto exclusivo por tempo limitado</div>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="head" style="text-align:center">
+      <img class="logo" src="img/00.webp" alt="Iniciante Turbo" width="900" height="566" fetchpriority="high">
+    </div>
+        <div class="in">
+      <h1>Pare de se sentir <span>perdido no tatame</span></h1>
+      <p class="sub">A chave não é decorar posições. É entender o <b>Jiu-Jitsu de verdade</b>.</p>
+      <p class="sub2">Aprenda os conceitos, fundamentos e técnicas que vão ajudar você a tomar melhores decisões no tatame e evoluir muito mais rápido.</p>
+      <div class="who"><img src="img/27.jpg" alt=""><span><b>Prof. Leozadabjj</b>Faixa preta, mais de 14 anos de tatame</span></div>
+      <a id="cta1" class="btn pulse" href="#oferta">Quero destravar meu Jiu-Jitsu<small>Acesso imediato após a confirmação do pagamento</small></a>
+      <div class="trust">
+        <span><svg viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M8.5 12l2.5 2.5L15.5 10"/></svg>Compra 100% segura</span>
+        <span><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Acesso imediato</span>
+        <span><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>7 dias de garantia</span>
+      </div>
+    </div>
+  </div>
+</header>
+<div class="belt" aria-hidden="true"></div>
+
+<div class="stats">
+  <div><b>+1.000</b><span>alunos no digital</span></div>
+  <div><b>+20</b><span>módulos</span></div>
+  <div><b>+100</b><span>videoaulas</span></div>
+  <div><b>3</b><span>bônus incluídos</span></div>
+  
+</div>
+
+<main>
+<section class="diag"><div class="wrap"><div class="sh"><h2>O que mais te trava no rola?</h2><p>Toque na sua maior dificuldade e veja por onde começar.</p></div><div class="chips"><button type="button" aria-pressed="true" data-i="0">Sou amassado e não consigo sair</button><button type="button" aria-pressed="false" data-i="1">Não consigo passar a guarda</button><button type="button" aria-pressed="false" data-i="2">Não sei o que fazer na guarda</button><button type="button" aria-pressed="false" data-i="3">Não consigo finalizar</button><button type="button" aria-pressed="false" data-i="4">Travo na luta em pé</button><button type="button" aria-pressed="false" data-i="5">Acabei de começar</button></div><div aria-live="polite"><div class="res"><figure><img src="img/13.jpg" alt="" loading="lazy"><figcaption>Módulo 11: Defesas</figcaption></figure><figure><img src="img/09.jpg" alt="" loading="lazy"><figcaption>Módulo 7: Reposição de guarda</figcaption></figure></div><div class="res" hidden><figure><img src="img/06.jpg" alt="" loading="lazy"><figcaption>Módulo 4: Abertura da guarda fechada</figcaption></figure><figure><img src="img/07.jpg" alt="" loading="lazy"><figcaption>Módulo 5: Passagem</figcaption></figure></div><div class="res" hidden><figure><img src="img/08.jpg" alt="" loading="lazy"><figcaption>Módulo 6: Como chamar para a guarda</figcaption></figure><figure><img src="img/10.jpg" alt="" loading="lazy"><figcaption>Módulo 8: Guarda</figcaption></figure></div><div class="res" hidden><figure><img src="img/11.jpg" alt="" loading="lazy"><figcaption>Módulo 9: Ida para as costas</figcaption></figure><figure><img src="img/12.jpg" alt="" loading="lazy"><figcaption>Módulo 10: Finalizações</figcaption></figure></div><div class="res" hidden><figure><img src="img/05.jpg" alt="" loading="lazy"><figcaption>Módulo 3: Quedas</figcaption></figure><figure><img src="img/04.jpg" alt="" loading="lazy"><figcaption>Módulo 2: Posicionamento no tatame</figcaption></figure></div><div class="res" hidden><figure><img src="img/03.jpg" alt="" loading="lazy"><figcaption>Módulo 1: Como amarrar a faixa</figcaption></figure><figure><img src="img/15.jpg" alt="" loading="lazy"><figcaption>Bônus: Fundamentos</figcaption></figure></div></div><a class="btn cta" href="#oferta">Quero destravar meu Jiu-Jitsu</a></div></section>
+<section class="lt">
+  <div class="wrap">
+    <div class="sh">
+      <h2>Onde você está e onde pode <span class="or">chegar</span></h2>
+      <p>O Iniciante Turbo é para quem começou há pouco e se sente perdido no tatame, e para quem treina há mais tempo mas ainda não domina o essencial.</p>
+    </div>
+    <div class="two">
+      <div class="box">
+        <h3>Onde você está agora</h3>
+        <ul>
+          <li>Vai embora frustrado dos treinos</li>
+          <li>Sem confiança na hora do rola</li>
+          <li>Com dificuldade de escapar de posições ruins</li>
+          <li>Esquece o que aprendeu no treino</li>
+          <li>Não consegue construir o próprio jogo</li>
+        </ul>
+      </div>
+      <div class="box win">
+        <h3 class="or">Onde você pode chegar</h3>
+        <ul>
+          <li>Parar de ser amassado e começar a finalizar</li>
+          <li>Rolar com qualquer pessoa com autoconfiança</li>
+          <li>Dominar as técnicas essenciais de cada posição</li>
+          <li>Não esquecer mais defesas e finalizações</li>
+          <li>Conectar os movimentos durante a luta</li>
+        </ul>
+      </div>
+    </div>
+    <a class="btn cta" href="#oferta">Quero destravar meu Jiu-Jitsu<small>Ver o que está incluído</small></a>
+  </div>
+</section>
+
+<section class="dk">
+  <div class="wrap">
+    <div class="sh"><h2>O que você leva no <span class="or">Iniciante Turbo</span></h2></div>
+    <div class="feat">
+      <div class="f"><i><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M10 8.5l5 3.5-5 3.5z"/></svg></i><div><b>+20 módulos e +100 videoaulas</b><span>Passo a passo, das técnicas essenciais ao jogo completo.</span></div></div>
+      <div class="f"><i><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4.5"/><circle cx="12" cy="12" r="1"/></svg></i><div><b>Conceitos de cada situação</b><span>Você entende o porquê e para de depender de decoreba.</span></div></div>
+      <div class="f"><i><svg viewBox="0 0 24 24"><rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M11 18.5h2"/></svg></i><div><b>Área de membros exclusiva</b><span>Assista no celular, tablet ou notebook, quando e onde quiser.</span></div></div>
+    </div>
+    <h3 class="sub-h">Veja o que você terá acesso</h3>
+    <p>Passe o dedo para pausar</p>
+    <div class="marquee" aria-label="Módulos do curso"><div class="track" id="trk">
+      <img src="img/01.jpg" alt="Comece aqui: introdução" width="360" height="540" loading="lazy">
+      <img src="img/02.jpg" alt="O segredo da evolução" width="360" height="540" loading="lazy">
+      <img src="img/03.jpg" alt="Módulo 1: como amarrar a faixa corretamente" width="360" height="540" loading="lazy">
+      <img src="img/04.jpg" alt="Módulo 2: posicionamento correto no tatame" width="360" height="540" loading="lazy">
+      <img src="img/05.jpg" alt="Módulo 3: quedas" width="360" height="540" loading="lazy">
+      <img src="img/06.jpg" alt="Módulo 4: abertura da guarda fechada" width="360" height="540" loading="lazy">
+      <img src="img/07.jpg" alt="Módulo 5: passagem" width="360" height="540" loading="lazy">
+      <img src="img/08.jpg" alt="Módulo 6: como chamar para a guarda" width="360" height="540" loading="lazy">
+      <img src="img/09.jpg" alt="Módulo 7: reposição de guarda" width="360" height="540" loading="lazy">
+      <img src="img/10.jpg" alt="Módulo 8: guarda" width="360" height="540" loading="lazy">
+      <img src="img/11.jpg" alt="Módulo 9: ida para as costas" width="360" height="540" loading="lazy">
+      <img src="img/12.jpg" alt="Módulo 10: finalizações" width="360" height="540" loading="lazy">
+      <img src="img/13.jpg" alt="Módulo 11: defesas" width="360" height="540" loading="lazy">
+    </div></div>
+    <h3 class="sub-h">Por dentro da área de membros</h3>
+    <p>Veja como é o seu acesso</p>
+    <div class="vid"><img class="vimg" src="img/14.webp" loading="lazy" alt="Gravação da área de membros do Iniciante Turbo, com os módulos passando" width="720" height="339" decoding="async"><video id="mv" autoplay muted loop playsinline webkit-playsinline preload="none" aria-hidden="true" tabindex="-1"></video></div>
+    <a class="btn cta" href="#oferta">Quero acessar todos os módulos<small>Ver o que está incluído</small></a>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="wrap">
+    <div class="sh"><h2>Para quem é o <span class="or">Iniciante Turbo?</span></h2></div>
+    <div class="two">
+      <div class="box quem"><i class="fx branca" aria-hidden="true"></i><h3>Sou faixa branca</h3><p>Quero parar de ser amassado, saber o que fazer em cada posição e chegar no treino com confiança.</p></div>
+      <div class="box quem"><i class="fx azul" aria-hidden="true"></i><h3>Já sou faixa azul</h3><p>Quero ajustar os fundamentos que ficaram soltos, conectar as posições e ter um jogo mais eficiente.</p></div>
+    </div>
+    <a class="btn cta" href="#oferta">Quero destravar meu Jiu-Jitsu</a>
+  </div>
+</section>
+<section class="og">
+  <div class="wrap">
+    <div class="sh"><h2>Como <span class="or">funciona</span></h2></div>
+    <div class="steps">
+      <div class="st"><b>Faça sua inscrição</b><span>Pagamento seguro pela Kiwify, no cartão de crédito, boleto ou Pix.</span></div>
+      <div class="st"><b>Receba o acesso por e-mail</b><span>Você recebe o link da área de membros e cria sua senha.</span></div>
+      <div class="st"><b>Assista e aplique no treino</b><span>Assista às aulas pelo aplicativo ou navegador da Kiwify e leve os conceitos para o tatame.</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="wrap">
+    <div class="sh"><h2>Bônus <span class="or">incluídos</span></h2><p>Materiais complementares para lapidar o seu jogo.</p></div>
+    <div class="bonus">
+      <article><img src="img/15.jpg" alt="Bônus: Fundamentos" loading="lazy" width="360" height="540"><div class="bi"><span class="tag">BÔNUS 1</span><h3>Fundamentos</h3><p>Rolamentos, amortecimentos, saída de quadril, levantada técnica e mais.</p></div></article>
+      <article><img src="img/16.jpg" alt="Bônus: Treino de Mobilidade" loading="lazy" width="360" height="540"><div class="bi"><span class="tag">BÔNUS 2</span><h3>Treino de Mobilidade</h3><p>Movimentos mais amplos e fluidos facilitam a execução das técnicas.</p></div></article>
+      <article><img src="img/17.jpg" alt="Bônus: Drills de Alta Performance" loading="lazy" width="360" height="540"><div class="bi"><span class="tag">BÔNUS 3</span><h3>Drills de Alta Performance</h3><p>Lapide as aplicações específicas que você usa durante os rolas.</p></div></article>
+    </div>
+    <a class="btn cta" href="#oferta">Quero o curso e os bônus<small>Garantia incondicional de 7 dias</small></a>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="wrap prof">
+    <img class="me" src="img/27.jpg" alt="Leonardo Brocca, professor faixa preta, de kimono azul" width="640" height="640" loading="lazy">
+    <div>
+      <h2>Quem vai te <span class="or">ensinar</span></h2>
+      <p><strong>Leonardo Brocca</strong> é atleta e professor faixa preta, com mais de 14 anos de arte suave, mais de 12 como competidor e mais de 1.000 alunos no digital.</p>
+      <p>Seu objetivo com o Iniciante Turbo é que você domine as técnicas fundamentais e tenha um jogo eficiente no tatame.</p>
+      <div class="th">Títulos e conquistas</div>
+      <div class="titles">
+        <span><b>🏆 Pan-Americano CBJJE</b><small>Campeonato oficial da Confederação Brasileira de Jiu-Jitsu Esportivo</small></span>
+        <span><b>🏆 São Leopoldo Open CBJJ</b><small>Campeonato aberto da Confederação Brasileira de Jiu-Jitsu</small></span>
+        <span><b>🏆 Campeão Paulista</b><small>Título estadual no jiu-jítsu paulista</small></span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="sh"><h2>Depoimentos</h2><p>São mais de 1.000 alunos no digital. Veja o que alguns deles mandaram.</p></div>
+    <div class="dep"><button class="arr l" type="button" aria-label="Depoimento anterior">&#8249;</button><div class="mods" id="dep" tabindex="0" aria-label="Depoimentos de alunos">
+      <img src="img/18.jpg" alt="Aluno: melhorei muito o meu jiu-jitsu" width="489" height="223">
+      <img src="img/19.jpg" alt="Aluno: finalizando até faixa marrom no treino" width="520" height="172">
+      <img src="img/20.jpg" alt="Aluna: curso maravilhoso, vale mais do que é cobrado" width="476" height="209">
+      <img src="img/21.jpg" alt="Aluna faixa azul: medalha no segundo campeonato" width="516" height="496">
+      <img src="img/22.jpg" alt="Aluno: evoluindo muito com as estratégias" width="520" height="177">
+      <img src="img/23.jpg" alt="Aluno: conteúdo direto, fácil de consumir e aplicar" width="540" height="275">
+      <img src="img/24.jpg" alt="Aluno faixa branca: campeão no primeiro campeonato" width="471" height="457">
+      <img src="img/25.jpg" alt="Aluno no Instagram: meu jiu evoluiu muito depois de adquirir o curso" width="720" height="133">
+      <img src="img/26.jpg" alt="Aluno de Aracaju: comecei há três aulas e já consegui assimilar várias coisas com o Iniciante Turbo" width="720" height="410">
+    </div><button class="arr r" type="button" aria-label="Próximo depoimento">&#8250;</button></div>
+    <p class="hint">Passa sozinho. Toque para pausar e arraste ou use as setas</p>
+  </div>
+</section>
+
+<section class="offer" id="oferta">
+  <div class="wrap">
+    <div class="sh"><h2>Tudo que você recebe</h2></div>
+    <div class="deal">
+      <h3 class="dt">Iniciante Turbo</h3>
+      <ul>
+        <li>Mais de 20 módulos e 100 videoaulas</li>
+        <li>Bônus 1: Fundamentos</li>
+        <li>Bônus 2: Treino de Mobilidade</li>
+        <li>Bônus 3: Drills de Alta Performance</li>
+        <li>Garantia incondicional de 7 dias</li>
+      </ul>
+      <div class="save">Desconto exclusivo</div>
+      <div class="old">De <s>R$ 397,00</s> por apenas</div>
+      <div class="price"><small>12x de</small>R$ 10,03</div>
+      <div class="cash">ou <b>R$ 97,00</b> à vista</div>
+      <span class="save">Economize R$ 300,00 à vista</span>
+      <a class="btn pulse" id="buy" href="https://pay.kiwify.com.br/gXrfIjn" rel="noopener">Garantir meu acesso agora<small>Acesso imediato após a confirmação</small></a>
+      <div class="sec">
+        <span><svg viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 018 0v3"/></svg>Compra segura</span>
+        <span><svg viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/></svg>Satisfação garantida</span>
+        <span><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Privacidade protegida</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap guar">
+    <img class="seal" src="img/28.jpg" alt="Garantia de 7 dias. Experimente por 7 dias, risco zero." width="640" height="640" loading="lazy">
+    <p>Entre, assista às aulas e aplique no treino. Se em 7 dias você achar que o Iniciante Turbo não é para você, basta enviar um e-mail e eu devolvo <b>100% do seu dinheiro</b>. Sem perguntas.</p>
+  </div>
+</section>
+
+<section class="lt">
+  <div class="wrap">
+    <div class="sh"><h2>Perguntas <span class="or">frequentes</span></h2></div>
+    <div class="faq">
+      <details><summary>Já tenho professor. Por que fazer o curso?</summary><p>Seu professor continua sendo essencial. O curso organiza o que você estuda em casa para chegar no treino sabendo o que praticar.</p></details>
+      <details><summary>Curso online substitui o treino?</summary><p>Não. Ele existe para o seu treino render mais.</p></details>
+      <details><summary>Para quem é esse treinamento?</summary><p>Para quem acabou de iniciar e se sente perdido, e para quem já pratica há algum tempo mas sente que não está evoluindo.</p></details>
+      <details><summary>Como recebo o acesso?</summary><p>Após a compra, você recebe um e-mail com o link da área de membros, onde gera sua senha.</p></details>
+      <details><summary>Dá para assistir pelo celular?</summary><p>Sim. Basta baixar o aplicativo da Kiwify.</p></details>
+      <details><summary>Quanto tempo terei de acesso?</summary><p>Você tem 1 ano (12 meses) de acesso. Na página de pagamento há também a opção de acesso vitalício.</p></details>
+      <details><summary>Qual a idade indicada?</summary><p>A metodologia serve para todas as idades, de crianças a adultos.</p></details>
+      <details><summary>Sou professor. O curso serve para mim?</summary><p>Sim. Há raspagens, passagens de guarda, quedas, defesas, finalizações e muito mais para aplicar nos seus treinos e aulas.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="final dk">
+  <div class="wrap">
+    <img class="gor" src="img/29.webp" alt="Mascote do Iniciante Turbo" width="560" height="666" loading="lazy">
+    <h2>Chegou a hora de <span class="or">evoluir</span></h2>
+    <p>Não adie seus resultados. Comece hoje com o desconto exclusivo e leve os 3 bônus.</p>
+    <a class="btn cta pulse" id="cta-final" href="#oferta">Quero começar a evoluir agora<small>Ver o que está incluído</small></a>
+    <a class="wa" href="https://wa.me/message/HM7UZY36JKAHF1" rel="noopener">Ficou com dúvida? Fale comigo no WhatsApp</a>
+  </div>
+</section>
+</main>
+
+<footer class="dk"><p>Resultados variam conforme a dedicação e a frequência de treino de cada aluno.</p>
+  <div class="wrap">
+    <p class="dom">Iniciante Turbo · Prof. Leozadabjj</p>
+    <p>© Leonardo Brocca 2026. Todos os direitos reservados.</p>
+    <p>Este site não faz parte do Facebook ou de qualquer plataforma do Meta, nem é endossado por elas.</p>
+  </div>
+</footer>
+
+
+<script>
+// Depoimentos em loop infinito (pausa ao tocar; setas e arrastar funcionam)
+(function(){
+  var c=document.getElementById('dep');if(!c)return;
+  var kids=[].slice.call(c.children),N=kids.length,i,k,j;
+  for(j=0;j<2;j++){for(i=0;i<N;i++){k=kids[i].cloneNode(true);k.alt='';k.setAttribute('aria-hidden','true');c.appendChild(k)}}
+  var per=0,pos=0,hold=false,tm;
+  function measure(){per=c.children[N].offsetLeft-c.children[0].offsetLeft;return per}
+  function start(){if(!measure())return;pos=per;c.scrollLeft=per}
+  function wrap(){if(!per)return;var x=c.scrollLeft;if(x>=2*per){c.scrollLeft=x-per;pos=c.scrollLeft}else if(x<per*0.5){c.scrollLeft=x+per;pos=c.scrollLeft}}
+  function pause(ms){hold=true;clearTimeout(tm);tm=setTimeout(function(){pos=c.scrollLeft;hold=false},ms||2600)}
+  function step(){if(!hold&&per){pos+=0.55;if(pos>=2*per)pos-=per;c.scrollLeft=pos}requestAnimationFrame(step)}
+  ['touchstart','pointerdown','wheel','mouseenter','focusin'].forEach(function(e){c.addEventListener(e,function(){pause(e==='mouseenter'?1200:2600)},{passive:true})});
+  c.addEventListener('mouseleave',function(){pause(600)});
+  c.addEventListener('scroll',function(){if(hold)wrap()},{passive:true});
+  var b=document.querySelectorAll('.dep .arr');
+  b[0].addEventListener('click',function(){pause(3200);c.scrollBy({left:-330,behavior:'smooth'})});
+  b[1].addEventListener('click',function(){pause(3200);c.scrollBy({left:330,behavior:'smooth'})});
+  window.addEventListener('resize',function(){measure()});
+  start();window.addEventListener('load',start);requestAnimationFrame(step);
+})();
+// Loop infinito dos módulos
+(function(){var t=document.getElementById('trk');if(!t)return;
+  Array.prototype.slice.call(t.children).forEach(function(n){var c=n.cloneNode(true);c.setAttribute('aria-hidden','true');c.alt='';t.appendChild(c)})})();
+</script>
+<script>
+// Área de membros: a animação (WebP) aparece sempre; se o aparelho tocar o vídeo MP4 (qualidade total), ele assume.
+(function(){
+  var v=document.getElementById('mv'),box=v&&v.parentNode;if(!v||!v.canPlayType||!v.canPlayType('video/mp4'))return;
+  v.muted=true;v.defaultMuted=true;v.setAttribute('muted','');v.playsInline=true;
+  var ok=false,loaded=false;
+  function go(){var p;try{p=v.play()}catch(e){}if(p&&p.catch)p.catch(function(){})}
+  v.addEventListener('playing',function(){if(ok)return;ok=true;box.classList.add('on');
+    setTimeout(function(){var im=box.querySelector('.vimg');if(im)im.style.visibility='hidden'},420)});
+  function load(){if(loaded)return;loaded=true;v.preload='auto';v.src='area-de-membros.mp4';v.load()}
+  if('IntersectionObserver' in window){
+    new IntersectionObserver(function(en){if(en[0].isIntersecting)load()},{rootMargin:'700px 0px'}).observe(box);
+    new IntersectionObserver(function(en){if(en[0].isIntersecting){load();go()}else if(loaded){v.pause()}},{threshold:.2}).observe(box);
+  }else{load();go()}
+  document.addEventListener('touchstart',function(){if(loaded&&v.paused)go()},{passive:true});
+})();
+</script>
+<script>
+document.querySelectorAll('.chips button').forEach(function(b){b.onclick=function(){
+  document.querySelectorAll('.chips button').forEach(function(x){x.setAttribute('aria-pressed',x===b)});
+  document.querySelectorAll('.res').forEach(function(r,i){r.hidden=i!=b.dataset.i})}});
+// COLE AQUI O ID DO SEU PIXEL DA META (só números, entre as aspas)
+var PIXEL_ID='';
+(function(){
+  var buy=document.getElementById('buy');
+  // repassa as UTMs do anúncio para o checkout
+  if(location.search)buy.href+=location.search;
+  if(!PIXEL_ID)return;
+  !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+  fbq('init',PIXEL_ID);fbq('track','PageView');
+  if('IntersectionObserver' in window){var o=new IntersectionObserver(function(e){if(e[0].isIntersecting){fbq('track','ViewContent');o.disconnect()}},{threshold:.3});o.observe(document.getElementById('oferta'))}
+  buy.addEventListener('click',function(){fbq('trackCustom','CliqueCheckout')});
+})();
+</script>
+</body>
+</html>
